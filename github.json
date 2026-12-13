@@ -1,45 +1,6 @@
 {
-  "totalContributions": 439,
+  "totalContributions": 440,
   "weeks": [
-    {
-      "days": [
-        {
-          "date": "2025-12-07",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-09",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-10",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0,
-          "level": 0
-        }
-      ]
-    },
     {
       "days": [
         {
@@ -2063,8 +2024,17 @@
         },
         {
           "date": "2026-12-12",
-          "count": 1,
-          "level": 1
+          "count": 2,
+          "level": 2
+        }
+      ]
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-13",
+          "count": 0,
+          "level": 0
         }
       ]
     }
